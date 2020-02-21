@@ -1,0 +1,1 @@
+https://github.com/ZhiminXu/DesignPatterns/wiki/1-%E5%BC%95%E8%A8%80#13-%E8%BD%AF%E4%BB%B6%E8%AE%BE%E8%AE%A1%E5%A4%8D%E6%9D%82%E6%80%A7
